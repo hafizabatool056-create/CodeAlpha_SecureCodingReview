@@ -7,7 +7,7 @@ Security audit of a small Python (Flask) login and ping application, done for th
 ## Files
 - `app_vulnerable.py`: insecure version for review
 - `app_secure.py`: fixed version
-- `bandit_report.txt`, `bandit_report_secure.txt`: Bandit output (add from your Desktop folder)
+- `bandit_report.txt`, `bandit_report_secure.txt`: Bandit output
 - `screenshots/`: evidence
 
 ## How to run Bandit
